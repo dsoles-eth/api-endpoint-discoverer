@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "api-endpoint-discoverer"
+version = "0.1.0"
+description = "A static analysis CLI that automatically discovers and documents all API endpoints within a codebase without running the application."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "click", "ast", "rich", "openapi-spec-validator"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/api-endpoint-discoverer"

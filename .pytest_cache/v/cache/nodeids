@@ -1,0 +1,14 @@
+[
+  "tests/test_code_parser.py::TestParseFile::test_parse_file_not_found",
+  "tests/test_code_parser.py::TestParseFile::test_parse_file_permission_error",
+  "tests/test_code_parser.py::TestParseFile::test_parse_file_success",
+  "tests/test_endpoint_extractor.py::TestExtractEndpoints::test_extract_get_endpoints",
+  "tests/test_endpoint_extractor.py::TestExtractEndpoints::test_extract_mixed_endpoints",
+  "tests/test_endpoint_extractor.py::TestExtractEndpoints::test_extract_post_endpoints",
+  "tests/test_endpoint_extractor.py::TestReadSourceFile::test_read_file_not_found",
+  "tests/test_endpoint_extractor.py::TestReadSourceFile::test_read_file_permission_error",
+  "tests/test_endpoint_extractor.py::TestReadSourceFile::test_read_file_success",
+  "tests/test_endpoint_extractor.py::TestValidateEndpoints::test_validate_endpoints_failure",
+  "tests/test_endpoint_extractor.py::TestValidateEndpoints::test_validate_endpoints_network_timeout",
+  "tests/test_endpoint_extractor.py::TestValidateEndpoints::test_validate_endpoints_success"
+]
